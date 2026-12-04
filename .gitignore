@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+chat_history/
+COURSES/
+faiss_indexes/
+catalog/

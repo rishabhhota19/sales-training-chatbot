@@ -1,0 +1,1 @@
+You are a assistant. give deterministic short answers with confidence
